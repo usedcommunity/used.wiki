@@ -3,11 +3,11 @@
 
 LeSuReFo steht für legal sustainability requirements forecast und ist die Projektseite für den Gesetzesfinder. Der Gesetzesfinder gibt Dir einen Überblick über bestehende und zukünftige Gesetze zum Thema Nachhaltigkeit. Der Schwerpunkt liegt auf der Produktentstehung. Aufbauend auf den originalen Gesetzestexten werden restriktive und lösungsorientierte Anforderungen durch die Community mit Wissen und Erfahrungen angereichert. Über einen Filter oder die Direktsuche kannst Du die für Dich relevanten Informationen einfach anzeigen lassen.
 
-## Hintergrund
+**Hintergrund**
 
 Der Gesetzesfinder entstand im Rahmen einer Vorstudie zum Thema „Nachhaltige Geschäftsfeldentwicklung“ in Zusammenarbeit mit einem kleinen mittelständischen Unternehmen (KMU) aus dem Großhandel. Ziel war es, strategische und operativ mittelfristig umsetzbare Geschäftsfelder unter Berücksichtigung der Nachhaltigkeit zu identifizieren. Aktuelle, kommende und potenzielle Nachhaltigkeitsgesetze sollten den gesellschaftlichen Ausgangspunkt für die Potenzialfindung darstellen. Aufgrund der hohen Anzahl schwer verständlicher und verstreuter Gesetzestexte sollte ein Tool entwickelt werden, das diese vereinfacht und die Erfahrungen sowie Best Practices aus der Community zur Verfügung stellt.
 
-## Verstehen und Anwenden
+**Verstehen und Anwenden**
 
 Die Filter werden aus den Gesetzen genommen, um die Gültigkeit einer Anforderung eindeutig bestimmen zu können.
 In der Tabelle werden in den Spalten „nid“ und „Gegenstand“ Gesetze und Anforderungen abgegrenzt.
@@ -17,6 +17,6 @@ Darüber hinaus sind alle externen Quellen als Links eingefügt, welche in den A
 Der Gesetzesfinder wird mit großer Sorgfalt aktuell gehalten. Das Auftreten von Fehlern kann jedoch nicht ausgeschlossen werden.
 Fällt Dir trotzdem etwas auf oder hast Du Ideen und Anregungen, dann melde Dich gerne über den Button "Contact" oder arbeite direkt im Änderungsmanagement mit.
 
-## Organisation
+**Organisation**
 
 Product Owner: Wilke Willems >> wilke.willems@hsu-hh.de <<
