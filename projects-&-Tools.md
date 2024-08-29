@@ -8,7 +8,7 @@ LeSuReFo steht für legal sustainability requirements forecast und ist die Proje
 
 Der Gesetzesfinder entstand im Rahmen einer Vorstudie zum Thema „Nachhaltige Geschäftsfeldentwicklung“ in Zusammenarbeit mit einem kleinen mittelständischen Unternehmen (KMU) aus dem Großhandel. Ziel war es, strategische und operativ mittelfristig umsetzbare Geschäftsfelder unter Berücksichtigung der Nachhaltigkeit zu identifizieren. Aktuelle, kommende und potenzielle Nachhaltigkeitsgesetze sollten den gesellschaftlichen Ausgangspunkt für die Potenzialfindung darstellen. Aufgrund der hohen Anzahl schwer verständlicher und verstreuter Gesetzestexte sollte ein Tool entwickelt werden, das diese vereinfacht und die Erfahrungen sowie Best Practices aus der Community zur Verfügung stellt.
 
-**Verstehen und Anwenden**
+### Verstehen und Anwenden
 
 Die Filter werden aus den Gesetzen genommen, um die Gültigkeit einer Anforderung eindeutig bestimmen zu können.
 In der Tabelle werden in den Spalten „nid“ und „Gegenstand“ Gesetze und Anforderungen abgegrenzt.
