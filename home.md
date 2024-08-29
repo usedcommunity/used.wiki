@@ -16,7 +16,7 @@ Diese Lösungen sind als Angebote zu verstehen, die der Allgemeinheit als Ausgan
 Jeder Beitrag hilft, unsere Ziele zu erreichen, die Gemeinschaft zu stärken und den Diskurs zu fördern.
 Durch die gemeinsame Arbeit tragen wir zur Förderung von Wissen und Fortschritt bei.
 
-# Gegenstand Nachhaltigkeitsanforderungen
+# Nachhaltigkeitsanforderungen
 
 Anforderungen sind ein zentraler Stellhebel für die Entwicklung nachhaltiger Produkte und Geschäftsmodelle. Angelehnt an den IEEE-Standard 610.12-1990 kann unter Nachhaltigkeitsanforderung eine Bedingung oder Fähigkeit verstanden werden, die ein System oder eine Systementwicklung erfüllen oder besitzen muss, um den Ansprüchen der Nachhaltigkeit gerecht zu werden.
 
