@@ -3,4 +3,5 @@
 
 > [used wiki](https://github.com/usedcommunity/used/wiki)
 
-> [used projects](https://github.com/usedcommunity/used/wiki/projects)
+> [used blog](https://mastodon.social/@usedcommunity)
+
