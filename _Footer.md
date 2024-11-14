@@ -1,3 +1,6 @@
-* [used landing page](https://used.community/)
-* [wiki](https://github.com/usedcommunity/used/wiki)
-* [projects](https://github.com/usedcommunity/used/wiki/projects)
+
+> [used landing page](https://used.community/)
+
+> [used wiki](https://github.com/usedcommunity/used/wiki)
+
+> [used projects](https://github.com/usedcommunity/used/wiki/projects)
