@@ -18,7 +18,7 @@ Nachhaltigkeitsanforderungen müssen in der Praxis aufwendig erarbeitet und in d
 * Fehlende Integrierbarkeit in die Informationsarchitektur
 * Viele weitere...
 
-Wie können wir die komplexen Herausforderungen der Nachhaltigkeit in konkrete, greifbare Maßnahmen umsetzen? used bietet dafür ein Anforderungskanon – ein Framework, das Menschen und Organisationen gezielt unterstützt, Barrieren auf dem Weg zur nachhaltigen Transformation zu überwinden. Der Ansatz verbindet Ansprüche aus verschiedenen Nachhaltigkeitsmodellen mit individuellen Bedürfnissen und Fragestellungen und ermöglicht so eine bestmögliche Unterstützung des Zusammenspiels von Prozessen, Methoden und Tools.
+Wie können wir die komplexen Herausforderungen der Nachhaltigkeit in konkrete, greifbare Maßnahmen umsetzen? used bietet dafür ein **Anforderungskanon** – ein Framework für Nachhaltigkeitsanforderungen, das Menschen und Organisationen gezielt auf unterschiedlichen Ebenen der Unternehmensarchitektur unterstützt, Barrieren auf dem Weg zur nachhaltigen Transformation zu überwinden. Der Ansatz verbindet Ansprüche aus verschiedenen Nachhaltigkeitsmodellen mit individuellen Bedürfnissen und Fragestellungen und ermöglicht so eine bestmögliche Unterstützung des Zusammenspiels von Prozessen, Methoden und Tools.
 
 
 # Ehrenamtliches Engagement
