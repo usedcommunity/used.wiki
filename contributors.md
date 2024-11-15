@@ -4,6 +4,9 @@
 
 # Wirtschaft
 
-> [Firma Kübler - Großhandel](https://geschenkemitmusik.de/)
+> [Kübler - Geschenke mit Musik](https://geschenkemitmusik.de/)
 
-> [Revent - workflow apps](https://www.reventwork.com/)
+> [Revent - Build internal workflow apps with zero effort](https://www.reventwork.com/)
+
+> [Contra - Computing an Optimal Network of Transit Routes through Mathematical Algorithms](https://www.reventwork.com/)
+
