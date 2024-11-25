@@ -3,6 +3,7 @@
 Wissenschaftliche Nachhaltigkeitsmodelle stellen die Grundlage für die Bewertung der Wirksamkeit von Maßnahmen dar. Das used Zielsystem leitet aus bekannten Modellen Zielgrößen für die Produktentstehung ab und bereitet diese übersichtlich auf. Über einen Graphen kann man sich durch unterschiedliche Zielsysteme navigieren und relevante Zusammenhänge zwischen Nachhaltigkeitszielen analysieren. Neben Suchfunktionen und Filtermöglichkeiten können identifizierte Ziele über eine Exportfunktion dokumentiert werden.
 
 # Zielgrößen
+
 ## Ionizing radiation (Ionisierende Strahlung)
 ### Beschreibung
 Ionisierende Strahlung entsteht durch radioaktive Zerfallsprozesse, Röntgenstrahlung oder künstliche Quellen wie Kernkraftwerke und medizinische Anwendungen. Diese Strahlung kann tief in Gewebe eindringen und DNA-Mutationen verursachen, die zu Krebs, genetischen Schäden oder Strahlenerkrankungen führen können. Betroffen sind nicht nur Menschen, sondern auch Pflanzen und Tiere, insbesondere wenn radioaktive Substanzen in die Umwelt gelangen.
@@ -13,6 +14,20 @@ Ionisierende Strahlung entsteht durch radioaktive Zerfallsprozesse, Röntgenstra
 * ReCiPe
 * GreenDeLTa OpenLCA LCIA Vergleich
 * Environmental Footprint
+### Beschreibung
+Der Abbau der Ozonschicht wird hauptsächlich durch halogenierte Kohlenwasserstoffe wie FCKWs, Halone und Bromide verursacht, die aus Kühlmitteln, Treibgasen oder industriellen Anwendungen stammen. Diese Chemikalien steigen in die Stratosphäre auf, wo sie unter UV-Strahlung Ozonmoleküle zerstören. Die Schädigung der Ozonschicht führt zu erhöhter UV-B-Strahlung, die Hautkrebs, Augenkrankheiten (z. B. Katarakte) und Schäden an Pflanzen und marinen Ökosystemen verursacht.
+* **Einheit:** kg CFC-11-Äquivalent
+* **Nachhaltigkeitsdimension:** Ökologisch 
+* **Objekt:** Zielgröße
+
+## Stratos. Ozone depletion (Stratosphärischer Ozonabbau)
+### Bestandteil in folgenden Modellen
+* ReCiPe
+* CML
+* Donut Model
+* Konzept der Planetarengrenzen
+* GreenDeLTa OpenLCA LCIA Vergleich
+* Environmental Footprint 
 
 # Hintergrund
 
