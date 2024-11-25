@@ -3,7 +3,16 @@
 Wissenschaftliche Nachhaltigkeitsmodelle stellen die Grundlage für die Bewertung der Wirksamkeit von Maßnahmen dar. Das used Zielsystem leitet aus bekannten Modellen Zielgrößen für die Produktentstehung ab und bereitet diese übersichtlich auf. Über einen Graphen kann man sich durch unterschiedliche Zielsysteme navigieren und relevante Zusammenhänge zwischen Nachhaltigkeitszielen analysieren. Neben Suchfunktionen und Filtermöglichkeiten können identifizierte Ziele über eine Exportfunktion dokumentiert werden.
 
 # Zielgrößen
-
+## Ionizing radiation (Ionisierende Strahlung)
+### Beschreibung
+Ionisierende Strahlung entsteht durch radioaktive Zerfallsprozesse, Röntgenstrahlung oder künstliche Quellen wie Kernkraftwerke und medizinische Anwendungen. Diese Strahlung kann tief in Gewebe eindringen und DNA-Mutationen verursachen, die zu Krebs, genetischen Schäden oder Strahlenerkrankungen führen können. Betroffen sind nicht nur Menschen, sondern auch Pflanzen und Tiere, insbesondere wenn radioaktive Substanzen in die Umwelt gelangen.
+* **Einheit:** Sievert (Sv), Man-Sievert (man-Sv), kBq (kilo Becquerel)
+* **Nachhaltigkeitsdimension:** Ökologisch
+* **Objekt:** Zielgröße
+### Bestandteil in folgenden Modellen
+* ReCiPe
+* GreenDeLTa OpenLCA LCIA Vergleich
+* Environmental Footprint 
 * [Ionizing radiation](https://github.com/usedcommunity/used/wiki/Ionizing-radiation-(Ionisierende-Strahlung))
 * [Stratos. Ozone depletion](https://github.com/usedcommunity/used/wiki/Stratos.-Ozone-depletion-(Stratosph%C3%A4rischer-Ozonabbau))
 
