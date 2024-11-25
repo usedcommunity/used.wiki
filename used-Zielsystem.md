@@ -14,13 +14,13 @@ Ionisierende Strahlung entsteht durch radioaktive Zerfallsprozesse, Röntgenstra
 * ReCiPe
 * GreenDeLTa OpenLCA LCIA Vergleich
 * Environmental Footprint
+
+## Stratos. Ozone depletion (Stratosphärischer Ozonabbau)
 ### Beschreibung
 Der Abbau der Ozonschicht wird hauptsächlich durch halogenierte Kohlenwasserstoffe wie FCKWs, Halone und Bromide verursacht, die aus Kühlmitteln, Treibgasen oder industriellen Anwendungen stammen. Diese Chemikalien steigen in die Stratosphäre auf, wo sie unter UV-Strahlung Ozonmoleküle zerstören. Die Schädigung der Ozonschicht führt zu erhöhter UV-B-Strahlung, die Hautkrebs, Augenkrankheiten (z. B. Katarakte) und Schäden an Pflanzen und marinen Ökosystemen verursacht.
 * **Einheit:** kg CFC-11-Äquivalent
 * **Nachhaltigkeitsdimension:** Ökologisch 
 * **Objekt:** Zielgröße
-
-## Stratos. Ozone depletion (Stratosphärischer Ozonabbau)
 ### Bestandteil in folgenden Modellen
 * ReCiPe
 * CML
