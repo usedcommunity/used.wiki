@@ -2,6 +2,11 @@
 
 Wissenschaftliche Nachhaltigkeitsmodelle stellen die Grundlage für die Bewertung der Wirksamkeit von Maßnahmen dar. Das used Zielsystem leitet aus bekannten Modellen Zielgrößen für die Produktentstehung ab und bereitet diese übersichtlich auf. Über einen Graphen kann man sich durch unterschiedliche Zielsysteme navigieren und relevante Zusammenhänge zwischen Nachhaltigkeitszielen analysieren. Neben Suchfunktionen und Filtermöglichkeiten können identifizierte Ziele über eine Exportfunktion dokumentiert werden.
 
+# Zielgrößen
+
+* [Ionizing radiation](https://github.com/usedcommunity/used/wiki/Ionizing-radiation-(Ionisierende-Strahlung))
+* [Stratos. Ozone depletion](https://github.com/usedcommunity/used/wiki/Stratos.-Ozone-depletion-(Stratosph%C3%A4rischer-Ozonabbau))
+
 # Hintergrund
 
 Es gibt eine Vielzahl an Nachhaltigkeitsmodellen, die unterschiedliche Schwerpunkt der Nachhaltigkeit adressieren. Auszugsweise sind zu nennen, die Sustainable Development Goals (SDG), die Planetary Boundaries oder das Donut-Modell. Für Entwickelnde ist die Deutung der Modelle für das eigene Handeln sehr schwer. Dazu kommt noch, dass einige Modelle politische Kompromisse darstellen. 
