@@ -131,22 +131,117 @@ Marine Eutrophierung wird durch die Zufuhr von Nährstoffen wie Stickstoff aus l
 ### Bestandteil in folgenden Modellen
 * ReCiPe
 * CML
+* GreenDeLTa OpenLCA LCIA Vergleich
+* Environmental Footprint
+
+## Freshwater eutrophication (Süßwassereutrophierung)
+### Beschreibung
+Phosphoreinträge aus Düngemitteln, Kläranlagen oder Industrie führen in Süßwassersystemen zu Algenblüten, die Sauerstoff aus dem Wasser verbrauchen. Dieser Sauerstoffmangel kann Fische und andere Wasserorganismen ersticken, was zu einem Verlust an biologischer Vielfalt führt. Übermäßiger Phosphor stammt oft aus intensiver Landwirtschaft und unzureichend behandelten Abwässern. Der Schaden kann sich auf Trinkwasserversorgung, Fischerei und die allgemeine Wasserqualität auswirken.
+* **Einheit:** kg P-Äquivalent
+* **Nachhaltigkeitsdimension:** Ökologisch
+* **Objekt:** Zielgröße
+### Bestandteil in folgenden Modellen
+* ReCiPe
+* CML
 * Donut Model
 * Konzept der Planetarengrenzen
 * GreenDeLTa OpenLCA LCIA Vergleich
 * Environmental Footprint
 * SDGs 
-* Unip/SETAC SLCA
-* PSILCA
-* Menschenrechte
-* Zauberscheiben der Nachhaltigkeit
-* Magisches Viereck
-* Magisches Dreieck
-* Ehrlenspiel
-* Balanced Score Card
-* Kano
 
-## 
+
+## Terrestrial eutrophication (Terrestrische Eutrophierung)
+### Beschreibung
+Stickstoffverbindungen wie Ammoniak (NH₃) und Stickoxide (NOx), die aus Landwirtschaft, Industrie und Verkehr stammen, verursachen übermäßige Nährstoffzufuhr in Böden. Dies führt zu einer Überdüngung, die empfindliche Ökosysteme wie Wälder und Wiesen stören kann. Besonders betroffen sind Pflanzen, die an nährstoffarme Böden angepasst sind, wodurch die Biodiversität stark zurückgeht. Luftgetragene Stickstoffverbindungen gelangen oft durch Deposition (Regen) in den Boden.
+* **Einheit:** kg N-Äquivalent
+* **Nachhaltigkeitsdimension:** Ökologisch
+* **Objekt:** Zielgröße
+### Bestandteil in folgenden Modellen
+* Environmental Footprint
+
+## Land use/transformation (Landnutzung/Transformation)
+### Beschreibung
+Die Umwandlung natürlicher Landschaften in Ackerland, Städte oder industrielle Flächen führt zu einem Verlust von Lebensräumen und Ökosystemleistungen. Dies schädigt die biologische Vielfalt, Kohlenstoffspeicher und Wasserkreisläufe. Besonders betroffen sind tropische Wälder, deren Abholzung auch die globale Erwärmung verstärkt. Die Langzeitschäden umfassen die Verringerung der Bodenfruchtbarkeit und die Verarmung an Lebensräumen.
+* **Einheit:** m²a (Flächenverbrauch pro Jahr), PDFm²a (potentieller Artenverlust)
+* **Nachhaltigkeitsdimension:** Ökologisch
+* **Objekt:** Zielgröße
+### Bestandteil in folgenden Modellen
+* ReCiPe
+* Donut Model
+* Konzept der Planetarengrenzen
+* GreenDeLTa OpenLCA LCIA Vergleich
+* Environmental Footprint
+
+## Terrestrial acidification (Terrestrische Versauerung)
+### Beschreibung
+Die Emission saurer Gase wie Schwefeldioxid (SO₂), Stickoxide (NOx) und Ammoniak (NH₃) verursacht die Versauerung von Böden und Wasserressourcen. Diese Stoffe stammen hauptsächlich aus fossilen Brennstoffen, landwirtschaftlichen Aktivitäten und Industrieprozessen. Versauerte Böden verlieren wichtige Nährstoffe und setzen toxische Metalle frei, die Pflanzen schädigen können. Besonders empfindlich sind Wälder, die durch Versauerung erheblich an Vitalität und Artenvielfalt verlieren können.
+* **Einheit:** kg SO₂-Äquivalent
+* **Nachhaltigkeitsdimension:** Ökologisch
+* **Objekt:** Zielgröße
+### Bestandteil in folgenden Modellen
+* ReCiPe
+* CML
+* GreenDeLTa OpenLCA LCIA Vergleich
+* Environmental Footprint
+
+## Biosphere integrity (Biosphärenintegrität)
+### Beschreibung
+Der Verlust an Biodiversität wird durch Zerstörung von Lebensräumen, Umweltverschmutzung, invasive Arten und Klimawandel verursacht. Landwirtschaftliche Expansion, Entwaldung und Urbanisierung reduzieren den Lebensraum vieler Arten. Auch Überfischung und Jagd tragen zum Verlust der Biosphärenintegrität bei. Langfristig wirkt sich dies negativ auf Ökosystemdienstleistungen wie Bestäubung, Kohlenstoffspeicherung und Wasserreinigung aus.
+* **Einheit:** Keine spezifische Einheit; Biodiversitätsverlust wird oft in PDF (potentially disappeared fraction) gemessen
+* **Nachhaltigkeitsdimension:** Ökologisch
+* **Objekt:** Zielgröße
+### Bestandteil in folgenden Modellen
+* ReCiPe
+* Donut Model
+* Konzept der Planetarengrenzen
+* SDGs 
+* Zauberscheiben der Nachhaltigkeit
+
+## Mineral resources (Mineralische Ressourcen)
+### Beschreibung
+Ausstehend
+* **Einheit:** kg abgebauter Rohstoffe, kg Cu-Äquivalent (Kupfer)
+* **Nachhaltigkeitsdimension:** Ökologisch
+* **Objekt:** Zielgröße
+### Bestandteil in folgenden Modellen
+* ReCiPe
+* CML
+* GreenDeLTa OpenLCA LCIA Vergleich
+* Environmental Footprint
+* Zauberscheiben der Nachhaltigkeit
+
+## Fossil resources (Fossile Ressourcen)
+### Beschreibung
+Ausstehend
+* **Einheit:** kg Öl-Äquivalent, MJ (MegaJoule)
+* **Nachhaltigkeitsdimension:** Ökologisch
+* **Objekt:** Zielgröße
+### Bestandteil in folgenden Modellen
+* ReCiPe
+* CML
+* GreenDeLTa OpenLCA LCIA Vergleich
+* Environmental Footprint
+* Zauberscheiben der Nachhaltigkeit
+
+## Energy Use (Energieverbrauch)
+### Beschreibung
+Energieverbrauch umfasst den Bedarf an Primär- und Sekundärenergie, einschließlich fossiler Brennstoffe, Kernenergie und erneuerbarer Energien. Ein hoher Energieverbrauch ist oft mit Ressourcenverbrauch, CO₂-Emissionen und Umweltverschmutzung verbunden. Hauptquellen sind Stromerzeugung, Verkehr und Industrie. Der Einsatz ineffizienter Technologien verschärft die Umweltauswirkungen, während erneuerbare Energien diese reduzieren können.
+* **Einheit:** MJ (MegaJoule), kWh (Kilowattstunden)
+* **Nachhaltigkeitsdimension:** Ökologisch
+* **Objekt:** Zielgröße
+### Bestandteil in folgenden Modellen
+* GreenDeLTa OpenLCA LCIA Vergleich
+
+## Odour (Geruch)
+### Beschreibung
+Geruchsemissionen entstehen durch industrielle Prozesse, Abwasseranlagen, landwirtschaftliche Tätigkeiten und Müllentsorgung. Ursache sind flüchtige organische Verbindungen, Schwefelwasserstoff und Ammoniak, die durch biologische Zersetzung oder chemische Reaktionen freigesetzt werden. Starke Gerüche können die Lebensqualität beeinträchtigen und bei empfindlichen Personen gesundheitliche Beschwerden wie Kopfschmerzen oder Übelkeit hervorrufen. In der Umwelt können Gerüche auch die Wahrnehmung von Ökosystemen stören.
+* **Einheit:** OU/m³ (Odour Units pro Kubikmeter)
+* **Nachhaltigkeitsdimension:** Ökologisch
+* **Objekt:** Zielgröße
+### Bestandteil in folgenden Modellen
+* GreenDeLTa OpenLCA LCIA Vergleich
+
+## ()
 ### Beschreibung
 
 * **Einheit:** 
@@ -170,7 +265,7 @@ Marine Eutrophierung wird durch die Zufuhr von Nährstoffen wie Stickstoff aus l
 * Balanced Score Card
 * Kano
 
-## 
+## ()
 ### Beschreibung
 
 * **Einheit:** 
@@ -194,7 +289,7 @@ Marine Eutrophierung wird durch die Zufuhr von Nährstoffen wie Stickstoff aus l
 * Balanced Score Card
 * Kano
 
-## 
+## ()
 ### Beschreibung
 
 * **Einheit:** 
