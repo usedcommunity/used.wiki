@@ -29,10 +29,78 @@ Der Abbau der Ozonschicht wird hauptsächlich durch halogenierte Kohlenwassersto
 * GreenDeLTa OpenLCA LCIA Vergleich
 * Environmental Footprint 
 
-## 
+## Particulate matter (Feinstaub)
 ### Beschreibung
+Feinstaub wird durch Verbrennungsprozesse in der Industrie, im Verkehr, in Kraftwerken und bei landwirtschaftlichen Tätigkeiten freigesetzt. Hauptquellen sind Dieselabgase, Kohleverbrennung und Staub aus Baustellen oder Ackerflächen. Partikel wie PM2.5 (kleiner als 2,5 Mikrometer) gelangen tief in die Lunge und können Atemwegserkrankungen, Herz-Kreislauf-Erkrankungen und sogar vorzeitigen Tod verursachen. Zudem können sie über längere Zeiträume in der Atmosphäre verbleiben und zur Sichtverschlechterung und Luftverschmutzung beitragen.
+* **Einheit:** PM10, PM2.5, kg PM2.5-Äquivalent
+* **Nachhaltigkeitsdimension:** Ökologisch
+* **Objekt:** Zielgröße
+### Bestandteil in folgenden Modellen
+* ReCiPe
+* Donut Model
+* Konzept der Planetarengrenzen
+* GreenDeLTa OpenLCA LCIA Vergleich
+* Environmental Footprint
+* Zauberscheiben der Nachhaltigkeit
 
-* **Einheit:** 
+## Trop. Ozon formation (Tropphärische Ozonbildung)
+### Beschreibung
+Bodennahes Ozon wird durch photochemische Reaktionen von Stickoxiden (NOx) und flüchtigen organischen Verbindungen (VOC) unter Sonneneinstrahlung gebildet. Hauptquellen dieser Substanzen sind Verkehr, industrielle Prozesse, Lösemittel und landwirtschaftliche Aktivitäten. Tropisches Ozon ist ein Reizgas, das Atemwegserkrankungen bei Menschen verursacht und das Pflanzenwachstum hemmen kann. 
+* **Einheit:** kg NMVOC-Äquivalent
+* **Nachhaltigkeitsdimension:** Ökologisch
+* **Objekt:** Zielgröße
+### Bestandteil in folgenden Modellen
+* ReCiPe
+* CML
+* GreenDeLTa OpenLCA LCIA Vergleich
+* Environmental Footprint
+* Zauberscheiben der Nachhaltigkeit
+
+
+## Water use (Wasserverbrauch)
+### Beschreibung
+Der Wasserverbrauch umfasst die Entnahme von Frischwasser aus Flüssen, Seen und Grundwasser für die Bewässerung, industrielle Nutzung oder Haushalte. Landwirtschaft ist der größte Verbraucher, insbesondere in wasserarmen Regionen. Übermäßige Entnahmen können zur Austrocknung von Gewässern, zum Rückgang des Grundwasserspiegels und zur Verschlechterung von Ökosystemen führen. Dies hat oft erhebliche Auswirkungen auf die Artenvielfalt und die Verfügbarkeit von Trinkwasser für Menschen.
+* **Einheit:** m³ Wasserverbrauch, m³ Wasserentzug
+* **Nachhaltigkeitsdimension:** Ökologisch
+* **Objekt:** Zielgröße
+### Bestandteil in folgenden Modellen
+* ReCiPe
+* Donut Model
+* Konzept der Planetarengrenzen
+* Environmental Footprint
+
+## Human Toxicity (Humantoxizität)
+### Beschreibung
+Humantoxizität wird durch chemische Schadstoffe wie Schwermetalle (z. B. Blei, Quecksilber), Pestizide oder flüchtige organische Verbindungen verursacht. Diese Substanzen gelangen durch industrielle Emissionen, Abwasser oder Landwirtschaft in die Umwelt. Menschen können über Nahrung, Trinkwasser, Hautkontakt oder Einatmen belastet werden, was Krankheiten wie Krebs, Organschäden oder neurologische Störungen auslösen kann. Die Schädigung ist oft langfristig und betrifft besonders verletzliche Bevölkerungsgruppen.
+* **Einheit:** CTUh (comparative toxic units for humans), kg 1,4-DB-Äquivalent
+* **Nachhaltigkeitsdimension:** Ökologisch
+* **Objekt:** Zielgröße
+### Bestandteil in folgenden Modellen
+* ReCiPe
+* CML
+* Donut Model
+* Konzept der Planetarengrenzen
+* GreenDeLTa OpenLCA LCIA Vergleich
+* Environmental Footprint
+
+## Eco Toxicity (Ökotoxizität)
+### Beschreibung
+Chemikalien wie Pestizide, Industrieabfälle oder Schwermetalle können aquatische und terrestrische Ökosysteme vergiften. Quellen sind meist Abwässer, Abfälle aus der Industrie und Düngemittel aus der Landwirtschaft. Ökotoxizität führt zu Schäden an Mikroorganismen, Fischen, Amphibien und Pflanzen und stört das ökologische Gleichgewicht. Solche Verschmutzungen können langfristige Auswirkungen haben, da sich toxische Substanzen in Nahrungsketten anreichern (Bioakkumulation).
+* **Einheit:** CTUe (comparative toxic units for ecosystems), kg 1,4-DB-Äquivalent
+* **Nachhaltigkeitsdimension:** Ökologisch
+* **Objekt:** Zielgröße
+### Bestandteil in folgenden Modellen
+* ReCiPe
+* CML
+* Donut Model
+* Konzept der Planetarengrenzen
+* GreenDeLTa OpenLCA LCIA Vergleich
+* Environmental Footprint
+
+## Global warming (Globale Erwärmung)
+### Beschreibung
+Treibhausgasemissionen wie Kohlendioxid (CO₂), Methan (CH₄) und Distickstoffmonoxid (N₂O) aus fossilen Brennstoffen, Landwirtschaft und Abholzung tragen zur globalen Erwärmung bei. Diese Gase verhindern die Wärmeabstrahlung der Erde in den Weltraum und führen so zur Temperaturerhöhung. Folgen sind Gletscherschmelze, Meeresspiegelanstieg, Extremwetterereignisse und der Verlust von Lebensräumen für Pflanzen und Tiere. Die Erwärmung verschärft auch andere ökologische Probleme wie Ozeanversauerung und Biodiversitätsverlust.
+* **Einheit:** kg CO₂-Äquivalent
 * **Nachhaltigkeitsdimension:** Ökologisch
 * **Objekt:** Zielgröße
 ### Bestandteil in folgenden Modellen
@@ -43,164 +111,21 @@ Der Abbau der Ozonschicht wird hauptsächlich durch halogenierte Kohlenwassersto
 * GreenDeLTa OpenLCA LCIA Vergleich
 * Environmental Footprint
 * SDGs 
-* Unip/SETAC SLCA
-* PSILCA
-* Menschenrechte
-* Zauberscheiben der Nachhaltigkeit
-* Magisches Viereck
-* Magisches Dreieck
-* Ehrlenspiel
-* Balanced Score Card
-* Kano
 
-## 
+## Ocean acidification (Ozeanversauerung)
 ### Beschreibung
-
-* **Einheit:** 
+Die Versauerung der Ozeane wird hauptsächlich durch die Aufnahme von CO₂ aus der Atmosphäre verursacht, das im Wasser Kohlensäure bildet. Hauptquellen sind fossile Brennstoffe, Zementproduktion und Entwaldung. Die Verringerung des pH-Werts beeinträchtigt Organismen, die Kalkstrukturen wie Schalen oder Korallen bilden, und stört die Nahrungsketten in marinen Ökosystemen. Langfristig bedroht dies die Artenvielfalt in den Ozeanen und auch Fischereierträge für den Menschen.
+* **Einheit:** kg SO₂-Äquivalent, mol H+-Äquivalent
 * **Nachhaltigkeitsdimension:** Ökologisch
 * **Objekt:** Zielgröße
 ### Bestandteil in folgenden Modellen
-* ReCiPe
-* CML
 * Donut Model
 * Konzept der Planetarengrenzen
-* GreenDeLTa OpenLCA LCIA Vergleich
-* Environmental Footprint
-* SDGs 
-* Unip/SETAC SLCA
-* PSILCA
-* Menschenrechte
-* Zauberscheiben der Nachhaltigkeit
-* Magisches Viereck
-* Magisches Dreieck
-* Ehrlenspiel
-* Balanced Score Card
-* Kano
 
-## 
+## Marine eutrophication (Marine Eutrophierung)
 ### Beschreibung
-
-* **Einheit:** 
-* **Nachhaltigkeitsdimension:** Ökologisch
-* **Objekt:** Zielgröße
-### Bestandteil in folgenden Modellen
-* ReCiPe
-* CML
-* Donut Model
-* Konzept der Planetarengrenzen
-* GreenDeLTa OpenLCA LCIA Vergleich
-* Environmental Footprint
-* SDGs 
-* Unip/SETAC SLCA
-* PSILCA
-* Menschenrechte
-* Zauberscheiben der Nachhaltigkeit
-* Magisches Viereck
-* Magisches Dreieck
-* Ehrlenspiel
-* Balanced Score Card
-* Kano
-
-## 
-### Beschreibung
-
-* **Einheit:** 
-* **Nachhaltigkeitsdimension:** Ökologisch
-* **Objekt:** Zielgröße
-### Bestandteil in folgenden Modellen
-* ReCiPe
-* CML
-* Donut Model
-* Konzept der Planetarengrenzen
-* GreenDeLTa OpenLCA LCIA Vergleich
-* Environmental Footprint
-* SDGs 
-* Unip/SETAC SLCA
-* PSILCA
-* Menschenrechte
-* Zauberscheiben der Nachhaltigkeit
-* Magisches Viereck
-* Magisches Dreieck
-* Ehrlenspiel
-* Balanced Score Card
-* Kano
-
-## 
-### Beschreibung
-
-* **Einheit:** 
-* **Nachhaltigkeitsdimension:** Ökologisch
-* **Objekt:** Zielgröße
-### Bestandteil in folgenden Modellen
-* ReCiPe
-* CML
-* Donut Model
-* Konzept der Planetarengrenzen
-* GreenDeLTa OpenLCA LCIA Vergleich
-* Environmental Footprint
-* SDGs 
-* Unip/SETAC SLCA
-* PSILCA
-* Menschenrechte
-* Zauberscheiben der Nachhaltigkeit
-* Magisches Viereck
-* Magisches Dreieck
-* Ehrlenspiel
-* Balanced Score Card
-* Kano
-
-## 
-### Beschreibung
-
-* **Einheit:** 
-* **Nachhaltigkeitsdimension:** Ökologisch
-* **Objekt:** Zielgröße
-### Bestandteil in folgenden Modellen
-* ReCiPe
-* CML
-* Donut Model
-* Konzept der Planetarengrenzen
-* GreenDeLTa OpenLCA LCIA Vergleich
-* Environmental Footprint
-* SDGs 
-* Unip/SETAC SLCA
-* PSILCA
-* Menschenrechte
-* Zauberscheiben der Nachhaltigkeit
-* Magisches Viereck
-* Magisches Dreieck
-* Ehrlenspiel
-* Balanced Score Card
-* Kano
-
-## 
-### Beschreibung
-
-* **Einheit:** 
-* **Nachhaltigkeitsdimension:** Ökologisch
-* **Objekt:** Zielgröße
-### Bestandteil in folgenden Modellen
-* ReCiPe
-* CML
-* Donut Model
-* Konzept der Planetarengrenzen
-* GreenDeLTa OpenLCA LCIA Vergleich
-* Environmental Footprint
-* SDGs 
-* Unip/SETAC SLCA
-* PSILCA
-* Menschenrechte
-* Zauberscheiben der Nachhaltigkeit
-* Magisches Viereck
-* Magisches Dreieck
-* Ehrlenspiel
-* Balanced Score Card
-* Kano
-
-## 
-### Beschreibung
-
-* **Einheit:** 
+Marine Eutrophierung wird durch die Zufuhr von Nährstoffen wie Stickstoff aus landwirtschaftlichen Abflüssen, Abwasser oder Industrieabfällen verursacht. Diese Nährstoffe fördern das Algenwachstum, das Sauerstoff im Wasser verbraucht und zu Hypoxie (Sauerstoffmangel) oder anoxischen Bedingungen führt. Solche "Todeszonen" bedrohen marine Lebensräume, verringern die Fischbestände und schädigen die marinen Ökosysteme langfristig. Besonders betroffen sind Gebiete mit intensiver landwirtschaftlicher Nutzung in Flussgebieten.
+* **Einheit:** kg N-Äquivalent
 * **Nachhaltigkeitsdimension:** Ökologisch
 * **Objekt:** Zielgröße
 ### Bestandteil in folgenden Modellen
