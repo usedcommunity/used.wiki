@@ -29,6 +29,30 @@ Der Abbau der Ozonschicht wird hauptsächlich durch halogenierte Kohlenwassersto
 * GreenDeLTa OpenLCA LCIA Vergleich
 * Environmental Footprint 
 
+## 
+### Beschreibung
+
+* **Einheit:** 
+* **Nachhaltigkeitsdimension:** Ökologisch
+* **Objekt:** Zielgröße
+### Bestandteil in folgenden Modellen
+* ReCiPe
+* CML
+* Donut Model
+* Konzept der Planetarengrenzen
+* GreenDeLTa OpenLCA LCIA Vergleich
+* Environmental Footprint
+* SDGs 
+* Unip/SETAC SLCA
+* PSILCA
+* Menschenrechte
+* Zauberscheiben der Nachhaltigkeit
+* Magisches Viereck
+* Magisches Dreieck
+* Ehrlenspiel
+* Balanced Score Card
+* Kano
+
 # Hintergrund
 
 Es gibt eine Vielzahl an Nachhaltigkeitsmodellen, die unterschiedliche Schwerpunkt der Nachhaltigkeit adressieren. Auszugsweise sind zu nennen, die Sustainable Development Goals (SDG), die Planetary Boundaries oder das Donut-Modell. Für Entwickelnde ist die Deutung der Modelle für das eigene Handeln sehr schwer. Dazu kommt noch, dass einige Modelle politische Kompromisse darstellen. 
