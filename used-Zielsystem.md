@@ -12,9 +12,7 @@ Ionisierende Strahlung entsteht durch radioaktive Zerfallsprozesse, Röntgenstra
 ### Bestandteil in folgenden Modellen
 * ReCiPe
 * GreenDeLTa OpenLCA LCIA Vergleich
-* Environmental Footprint 
-* [Ionizing radiation](https://github.com/usedcommunity/used/wiki/Ionizing-radiation-(Ionisierende-Strahlung))
-* [Stratos. Ozone depletion](https://github.com/usedcommunity/used/wiki/Stratos.-Ozone-depletion-(Stratosph%C3%A4rischer-Ozonabbau))
+* Environmental Footprint
 
 # Hintergrund
 
