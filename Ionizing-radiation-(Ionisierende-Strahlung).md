@@ -6,5 +6,5 @@ Ionisierende Strahlung entsteht durch radioaktive Zerfallsprozesse, Röntgenstra
 * **Objekt:** Zielgröße
 ## Bestandteil der folgenden Modelle
 * ReCiPe
-* GD
-* EC
+* GreenDeLTa OpenLCA LCIA Vergleich
+* Environmental Footprint 
