@@ -199,7 +199,7 @@ Der Verlust an Biodiversität wird durch Zerstörung von Lebensräumen, Umweltve
 
 ## Mineral resources (Mineralische Ressourcen)
 ### Beschreibung
-Ausstehend
+Der Abbau mineralischer Ressourcen wie Metalle und Seltene Erden verursacht direkte Umweltschäden wie Landschaftszerstörung und Bodenerosion. Hauptquellen sind Bergbau und industrielle Prozesse. Der intensive Abbau erschöpft die globalen Vorräte und führt zu geopolitischen Spannungen. Abraumhalden und giftige Rückstände verschmutzen Böden und Wasser, während die Energieintensität des Abbaus zur globalen Erwärmung beiträgt.
 * **Einheit:** kg abgebauter Rohstoffe, kg Cu-Äquivalent (Kupfer)
 * **Nachhaltigkeitsdimension:** Ökologisch
 * **Objekt:** Zielgröße
@@ -212,7 +212,7 @@ Ausstehend
 
 ## Fossil resources (Fossile Ressourcen)
 ### Beschreibung
-Ausstehend
+Die Förderung von Kohle, Öl und Gas zur Energieerzeugung und für industrielle Prozesse führt zur Erschöpfung dieser endlichen Ressourcen. Hauptquellen der Emissionen sind Kraftwerke, Verkehr und Heizsysteme. Fossile Brennstoffe verursachen nicht nur Treibhausgasemissionen, sondern auch Umweltverschmutzung und Habitatzerstörung durch Förderung und Transport. Die zunehmende Abhängigkeit von fossilen Energieträgern verstärkt langfristig die Klimakrise.
 * **Einheit:** kg Öl-Äquivalent, MJ (MegaJoule)
 * **Nachhaltigkeitsdimension:** Ökologisch
 * **Objekt:** Zielgröße
