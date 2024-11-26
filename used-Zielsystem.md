@@ -69,7 +69,7 @@ Der Wasserverbrauch umfasst die Entnahme von Frischwasser aus Flüssen, Seen und
 * Konzept der Planetarengrenzen
 * Environmental Footprint
 
-## Human Toxicity (Humantoxizität)
+## Human toxicity (Humantoxizität)
 ### Beschreibung
 Humantoxizität wird durch chemische Schadstoffe wie Schwermetalle (z. B. Blei, Quecksilber), Pestizide oder flüchtige organische Verbindungen verursacht. Diese Substanzen gelangen durch industrielle Emissionen, Abwasser oder Landwirtschaft in die Umwelt. Menschen können über Nahrung, Trinkwasser, Hautkontakt oder Einatmen belastet werden, was Krankheiten wie Krebs, Organschäden oder neurologische Störungen auslösen kann. Die Schädigung ist oft langfristig und betrifft besonders verletzliche Bevölkerungsgruppen.
 * **Einheit:** CTUh (comparative toxic units for humans), kg 1,4-DB-Äquivalent
@@ -83,7 +83,7 @@ Humantoxizität wird durch chemische Schadstoffe wie Schwermetalle (z. B. Blei, 
 * GreenDeLTa OpenLCA LCIA Vergleich
 * Environmental Footprint
 
-## Eco Toxicity (Ökotoxizität)
+## Eco toxicity (Ökotoxizität)
 ### Beschreibung
 Chemikalien wie Pestizide, Industrieabfälle oder Schwermetalle können aquatische und terrestrische Ökosysteme vergiften. Quellen sind meist Abwässer, Abfälle aus der Industrie und Düngemittel aus der Landwirtschaft. Ökotoxizität führt zu Schäden an Mikroorganismen, Fischen, Amphibien und Pflanzen und stört das ökologische Gleichgewicht. Solche Verschmutzungen können langfristige Auswirkungen haben, da sich toxische Substanzen in Nahrungsketten anreichern (Bioakkumulation).
 * **Einheit:** CTUe (comparative toxic units for ecosystems), kg 1,4-DB-Äquivalent
@@ -223,7 +223,7 @@ Die Förderung von Kohle, Öl und Gas zur Energieerzeugung und für industrielle
 * Environmental Footprint
 * Zauberscheiben der Nachhaltigkeit
 
-## Energy Use (Energieverbrauch)
+## Energy use (Energieverbrauch)
 ### Beschreibung
 Energieverbrauch umfasst den Bedarf an Primär- und Sekundärenergie, einschließlich fossiler Brennstoffe, Kernenergie und erneuerbarer Energien. Ein hoher Energieverbrauch ist oft mit Ressourcenverbrauch, CO₂-Emissionen und Umweltverschmutzung verbunden. Hauptquellen sind Stromerzeugung, Verkehr und Industrie. Der Einsatz ineffizienter Technologien verschärft die Umweltauswirkungen, während erneuerbare Energien diese reduzieren können.
 * **Einheit:** MJ (MegaJoule), kWh (Kilowattstunden)
@@ -267,7 +267,7 @@ Dieser Bereich umfasst die körperliche und psychische Gesundheit, den Zugang zu
 * Menschenrechte
 * Zauberscheiben der Nachhaltigkeit
 
-## Education(Bildung)
+## Education (Bildung)
 ### Beschreibung
 Bildung ist ein Schlüsselfaktor für individuelle Entwicklung und nachhaltigen gesellschaftlichen Fortschritt. Probleme entstehen durch unzureichenden Zugang zu Schulen, mangelnde Lehrqualität oder soziale und wirtschaftliche Barrieren. Analphabetismus und unzureichende Bildung beeinträchtigen die Fähigkeit zur Selbstbestimmung und erschweren den Zugang zu qualifizierten Arbeitsplätzen. Bildung fördert Gleichheit, Innovation und wirtschaftliche Entwicklung.
 * **Einheit:** Alphabetisierungsrate (%), durchschnittliche Schulbesuchsjahre, Zugang zu Bildungseinrichtungen (%)
@@ -318,7 +318,7 @@ Gleichheit und Gerechtigkeit sichern den gleichen Zugang zu Rechten, Ressourcen 
 * PSILCA
 * Menschenrechte
 
-## Freedom and Free Culture (Freiheit und freie Kultur)
+## Freedom and free culture (Freiheit und freie Kultur)
 ### Beschreibung
 Freiheit umfasst Meinungsfreiheit, künstlerische Ausdrucksmöglichkeiten und den Zugang zu kulturellen Gütern. Einschränkungen entstehen durch Zensur, politische Repression oder fehlende kulturelle Infrastruktur. Folgen sind die Unterdrückung kreativer und kritischer Stimmen sowie eine Verarmung des kulturellen Lebens. Freie Kultur stärkt die Identität und Vielfalt von Gemeinschaften.
 * **Einheit:** Press Freedom Index, Zugang zu kulturellen Einrichtungen (%)
@@ -462,7 +462,7 @@ Migration kann durch wirtschaftliche Not, Konflikte oder Klimawandel erzwungen w
 * PSILCA
 * Zauberscheiben der Nachhaltigkeit
 
-## Child Labor (Kinderarbeit)
+## Child labor (Kinderarbeit)
 ### Beschreibung
 Kinderarbeit entsteht durch Armut, mangelnde Bildungschancen oder wirtschaftliche Ausbeutung. Dies verhindert die körperliche und geistige Entwicklung von Kindern und beraubt sie ihrer Kindheit. Langfristig verstärkt Kinderarbeit Armut und Ungleichheit, da Bildung und Qualifikationen fehlen. Strenge Gesetze, soziale Unterstützungssysteme sowie die Kontrolle der Lieferketten können Kinder schützen.
 * **Einheit:** Anzahl arbeitender Kinder (Alter 5-17), Anteil an der Gesamtbevölkerung (%)
@@ -472,7 +472,7 @@ Kinderarbeit entsteht durch Armut, mangelnde Bildungschancen oder wirtschaftlich
 * Unip/SETAC SLCA
 * PSILCA
 
-## Forced Labor (Zwangsarbeit)
+## Forced labor (Zwangsarbeit)
 ### Beschreibung
 Zwangsarbeit betrifft Menschen, die gegen ihren Willen zur Arbeit gezwungen werden, oft unter Androhung von Gewalt. Ursachen sind Menschenhandel, Schuldknechtschaft oder fehlender gesetzlicher Schutz. Dies verletzt grundlegende Menschenrechte und fördert Ausbeutung. Internationale Zusammenarbeit und starke Gesetze sind nötig, um Zwangsarbeit zu beenden.
 * **Einheit:** Anzahl Betroffener weltweit, Anteil an der Arbeitskraft (%)
@@ -482,7 +482,7 @@ Zwangsarbeit betrifft Menschen, die gegen ihren Willen zur Arbeit gezwungen werd
 * Unip/SETAC SLCA
 * PSILCA
 
-## Fair Competition and no Curruption (Faire Wettbewerbsbedingungen und keine Korruption)
+## Fair competition and no curruption (Faire Wettbewerbsbedingungen und keine Korruption)
 ### Beschreibung
 Ein fairer Wettbewerb und Transparenz fördern Innovation und wirtschaftliches Wachstum. Korruption und Monopole hingegen behindern den Zugang zu Ressourcen, Dienstleistungen und wirtschaftlichen Chancen. Schädigungen entstehen durch Bestechung, Vetternwirtschaft oder unfaire Handelspraktiken. Antikorruptionsmaßnahmen und Transparenzstandards stärken das Vertrauen in Wirtschaft und Politik.
 * **Einheit:** Corruption Perception Index, Anzahl Wettbewerbsverstöße
@@ -492,7 +492,7 @@ Ein fairer Wettbewerb und Transparenz fördern Innovation und wirtschaftliches W
 * Unip/SETAC SLCA
 * PSILCA
 
-## Must-be Quality Elements (Basismerkmale)
+## Must-be quality elements (Basismerkmale)
 ### Beschreibung
 Basismerkmale sind die grundlegenden Eigenschaften oder Funktionen eines Produkts oder einer Dienstleistung, die vom Kunden als selbstverständlich vorausgesetzt werden. Sie erzeugen keine besondere Zufriedenheit, sind jedoch unverzichtbar. Ihr Fehlen führt zu Unzufriedenheit. Beispiele sind die Funktionsfähigkeit oder Sicherheit eines Produkts. Qualitätsmängel oder unzureichende Erfüllung dieser Grundanforderungen führen zu einem Rückgang des Umsatzes.
 * **Einheit:** Erfüllungsgrad, Fehlerquoten, Umsatzanteil
@@ -502,7 +502,7 @@ Basismerkmale sind die grundlegenden Eigenschaften oder Funktionen eines Produkt
 * Kano
 * Magisches Dreieck
 
-## One-dimensional Quality Elements (Leistungsmerkmale)
+## One-dimensional quality elements (Leistungsmerkmale)
 ### Beschreibung
 Leistungsmerkmale beschreiben die Funktionen oder Eigenschaften eines Produkts, die vom Kunden bewusst wahrgenommen und bewertet werden. Beispiele sind höhere Geschwindigkeit, bessere Effizienz oder innovative Funktionen. Schädigungen entstehen durch Überversprechen, mangelnde Qualität oder veraltete Technologien.
 * **Einheit:** Erfüllungsgrad, Umsatzanteil, technische Leistungsindikatoren
@@ -512,7 +512,7 @@ Leistungsmerkmale beschreiben die Funktionen oder Eigenschaften eines Produkts, 
 * Kano
 * Magisches Dreieck
 
-## Attractive Quality Elements (Begeisterungsmerkmale)
+## Attractive quality elements (Begeisterungsmerkmale)
 ### Beschreibung
 Begeisterungsmerkmale sind Eigenschaftenoder Funktionen, die Kunden nicht erwarten, aber stark positiv wahrnehmen, wenn sie vorhanden sind. Sie schaffen ein "Wow"-Erlebnis und stärken die Kundenbindung. Beispiele sind außergewöhnlicher Kundenservice oder exklusive Funktionen. Fehlende Begeisterungsmerkmale führen nicht zu Unzufriedenheit, bieten jedoch keinen Wettbewerbsvorteil.
 * **Einheit:** Net Promoter Score (NPS), Anteil positiver Kundenrückmeldungen (%)
