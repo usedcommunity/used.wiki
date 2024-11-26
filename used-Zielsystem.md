@@ -199,7 +199,7 @@ Der Verlust an Biodiversität wird durch Zerstörung von Lebensräumen, Umweltve
 
 ## Mineral resources (Mineralische Ressourcen)
 ### Beschreibung
-Der Abbau mineralischer Ressourcen wie Metalle und Seltene Erden verursacht direkte Umweltschäden wie Landschaftszerstörung und Bodenerosion. Hauptquellen sind Bergbau und industrielle Prozesse. Der intensive Abbau erschöpft die globalen Vorräte und führt zu geopolitischen Spannungen. Abraumhalden und giftige Rückstände verschmutzen Böden und Wasser, während die Energieintensität des Abbaus zur globalen Erwärmung beiträgt.
+Der Abbau mineralischer Ressourcen wie Metalle und Seltene Erden verursacht direkte Umweltschäden wie Landschaftszerstörung und Bodenerosion und kann sich negativ auf die langfristige Verfügbarkeit auswirken. Hauptquellen sind Bergbau und industrielle Prozesse. Der intensive Abbau erschöpft die globalen Vorräte und führt zu geopolitischen Spannungen. Abraumhalden und giftige Rückstände verschmutzen Böden und Wasser, während die Energieintensität des Abbaus zur globalen Erwärmung beiträgt.
 * **Einheit:** kg abgebauter Rohstoffe, kg Cu-Äquivalent (Kupfer)
 * **Nachhaltigkeitsdimension:** Ökologisch
 * **Objekt:** Zielgröße
