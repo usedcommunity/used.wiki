@@ -42,7 +42,9 @@ Feinstaub wird durch Verbrennungsprozesse in der Industrie, im Verkehr, in Kraft
 * **Einheit:** PM10, PM2.5, kg PM2.5-Äquivalent
 * **Nachhaltigkeitsdimension:** Ökologisch
 * **Objekt:** Zielgröße
-### Bestandteil in folgenden Modellen
+
+**Bestandteil in folgenden Modellen**
+
 * ReCiPe
 * Donut Model
 * Konzept der Planetarengrenzen
@@ -57,7 +59,9 @@ Bodennahes Ozon wird durch photochemische Reaktionen von Stickoxiden (NOx) und f
 * **Einheit:** kg NMVOC-Äquivalent
 * **Nachhaltigkeitsdimension:** Ökologisch
 * **Objekt:** Zielgröße
-### Bestandteil in folgenden Modellen
+
+**Bestandteil in folgenden Modellen**
+
 * ReCiPe
 * CML
 * GreenDeLTa OpenLCA LCIA Vergleich
@@ -72,7 +76,9 @@ Der Wasserverbrauch umfasst die Entnahme von Frischwasser aus Flüssen, Seen und
 * **Einheit:** m³ Wasserverbrauch, m³ Wasserentzug
 * **Nachhaltigkeitsdimension:** Ökologisch
 * **Objekt:** Zielgröße
-### Bestandteil in folgenden Modellen
+
+**Bestandteil in folgenden Modellen**
+
 * ReCiPe
 * Donut Model
 * Konzept der Planetarengrenzen
@@ -85,7 +91,9 @@ Humantoxizität wird durch chemische Schadstoffe wie Schwermetalle (z. B. Blei, 
 * **Einheit:** CTUh (comparative toxic units for humans), kg 1,4-DB-Äquivalent
 * **Nachhaltigkeitsdimension:** Ökologisch
 * **Objekt:** Zielgröße
-### Bestandteil in folgenden Modellen
+
+**Bestandteil in folgenden Modellen**
+
 * ReCiPe
 * CML
 * Donut Model
@@ -100,7 +108,9 @@ Chemikalien wie Pestizide, Industrieabfälle oder Schwermetalle können aquatisc
 * **Einheit:** CTUe (comparative toxic units for ecosystems), kg 1,4-DB-Äquivalent
 * **Nachhaltigkeitsdimension:** Ökologisch
 * **Objekt:** Zielgröße
-### Bestandteil in folgenden Modellen
+
+**Bestandteil in folgenden Modellen**
+
 * ReCiPe
 * CML
 * Donut Model
@@ -115,7 +125,9 @@ Treibhausgasemissionen wie Kohlendioxid (CO₂), Methan (CH₄) und Distickstoff
 * **Einheit:** kg CO₂-Äquivalent
 * **Nachhaltigkeitsdimension:** Ökologisch
 * **Objekt:** Zielgröße
-### Bestandteil in folgenden Modellen
+
+**Bestandteil in folgenden Modellen**
+
 * ReCiPe
 * CML
 * Donut Model
@@ -131,7 +143,9 @@ Die Versauerung der Ozeane wird hauptsächlich durch die Aufnahme von CO₂ aus 
 * **Einheit:** kg SO₂-Äquivalent, mol H+-Äquivalent
 * **Nachhaltigkeitsdimension:** Ökologisch
 * **Objekt:** Zielgröße
-### Bestandteil in folgenden Modellen
+
+**Bestandteil in folgenden Modellen**
+
 * Donut Model
 * Konzept der Planetarengrenzen
 
@@ -142,7 +156,9 @@ Marine Eutrophierung wird durch die Zufuhr von Nährstoffen wie Stickstoff aus l
 * **Einheit:** kg N-Äquivalent
 * **Nachhaltigkeitsdimension:** Ökologisch
 * **Objekt:** Zielgröße
-### Bestandteil in folgenden Modellen
+
+**Bestandteil in folgenden Modellen**
+
 * ReCiPe
 * CML
 * GreenDeLTa OpenLCA LCIA Vergleich
@@ -155,7 +171,9 @@ Phosphoreinträge aus Düngemitteln, Kläranlagen oder Industrie führen in Sü�
 * **Einheit:** kg P-Äquivalent
 * **Nachhaltigkeitsdimension:** Ökologisch
 * **Objekt:** Zielgröße
-### Bestandteil in folgenden Modellen
+
+**Bestandteil in folgenden Modellen**
+
 * ReCiPe
 * CML
 * Donut Model
@@ -172,7 +190,9 @@ Stickstoffverbindungen wie Ammoniak (NH₃) und Stickoxide (NOx), die aus Landwi
 * **Einheit:** kg N-Äquivalent
 * **Nachhaltigkeitsdimension:** Ökologisch
 * **Objekt:** Zielgröße
-### Bestandteil in folgenden Modellen
+
+**Bestandteil in folgenden Modellen**
+
 * Environmental Footprint
 
 ## Land use/transformation (Landnutzung/Transformation)
@@ -182,7 +202,9 @@ Die Umwandlung natürlicher Landschaften in Ackerland, Städte oder industrielle
 * **Einheit:** m²a (Flächenverbrauch pro Jahr), PDFm²a (potentieller Artenverlust)
 * **Nachhaltigkeitsdimension:** Ökologisch
 * **Objekt:** Zielgröße
-### Bestandteil in folgenden Modellen
+
+**Bestandteil in folgenden Modellen**
+
 * ReCiPe
 * Donut Model
 * Konzept der Planetarengrenzen
@@ -196,7 +218,9 @@ Die Emission saurer Gase wie Schwefeldioxid (SO₂), Stickoxide (NOx) und Ammoni
 * **Einheit:** kg SO₂-Äquivalent
 * **Nachhaltigkeitsdimension:** Ökologisch
 * **Objekt:** Zielgröße
-### Bestandteil in folgenden Modellen
+
+**Bestandteil in folgenden Modellen**
+
 * ReCiPe
 * CML
 * GreenDeLTa OpenLCA LCIA Vergleich
@@ -209,7 +233,9 @@ Der Verlust an Biodiversität wird durch Zerstörung von Lebensräumen, Umweltve
 * **Einheit:** Keine spezifische Einheit; Biodiversitätsverlust wird oft in PDF (potentially disappeared fraction) gemessen
 * **Nachhaltigkeitsdimension:** Ökologisch
 * **Objekt:** Zielgröße
-### Bestandteil in folgenden Modellen
+
+**Bestandteil in folgenden Modellen**
+
 * ReCiPe
 * Donut Model
 * Konzept der Planetarengrenzen
@@ -223,7 +249,9 @@ Der Abbau mineralischer Ressourcen wie Metalle und Seltene Erden verursacht dire
 * **Einheit:** kg abgebauter Rohstoffe, kg Cu-Äquivalent (Kupfer)
 * **Nachhaltigkeitsdimension:** Ökologisch
 * **Objekt:** Zielgröße
-### Bestandteil in folgenden Modellen
+
+**Bestandteil in folgenden Modellen**
+
 * ReCiPe
 * CML
 * GreenDeLTa OpenLCA LCIA Vergleich
@@ -237,7 +265,9 @@ Die Förderung von Kohle, Öl und Gas zur Energieerzeugung und für industrielle
 * **Einheit:** kg Öl-Äquivalent, MJ (MegaJoule)
 * **Nachhaltigkeitsdimension:** Ökologisch
 * **Objekt:** Zielgröße
-### Bestandteil in folgenden Modellen
+
+**Bestandteil in folgenden Modellen**
+
 * ReCiPe
 * CML
 * GreenDeLTa OpenLCA LCIA Vergleich
@@ -251,7 +281,9 @@ Energieverbrauch umfasst den Bedarf an Primär- und Sekundärenergie, einschlie�
 * **Einheit:** MJ (MegaJoule), kWh (Kilowattstunden)
 * **Nachhaltigkeitsdimension:** Ökologisch
 * **Objekt:** Zielgröße
-### Bestandteil in folgenden Modellen
+
+**Bestandteil in folgenden Modellen**
+
 * GreenDeLTa OpenLCA LCIA Vergleich
 
 ## Odour (Geruch)
@@ -261,7 +293,9 @@ Geruchsemissionen entstehen durch industrielle Prozesse, Abwasseranlagen, landwi
 * **Einheit:** OU/m³ (Odour Units pro Kubikmeter)
 * **Nachhaltigkeitsdimension:** Ökologisch
 * **Objekt:** Zielgröße
-### Bestandteil in folgenden Modellen
+
+**Bestandteil in folgenden Modellen**
+
 * GreenDeLTa OpenLCA LCIA Vergleich
 
 ## Food/zero hunger (Nahrung/kein Hunger)
@@ -271,7 +305,9 @@ Nahrungssicherheit bedeutet, dass alle Menschen jederzeit Zugang zu ausreichend 
 * **Einheit:** Kalorien/Tag, kg Lebensmittel/Person, Anteil unterernährter Menschen (%)
 * **Nachhaltigkeitsdimension:** Sozial
 * **Objekt:** Zielgröße
-### Bestandteil in folgenden Modellen
+
+**Bestandteil in folgenden Modellen**
+
 * Donut Model
 * SDGs 
 * Unip/SETAC SLCA
@@ -284,7 +320,9 @@ Dieser Bereich umfasst die körperliche und psychische Gesundheit, den Zugang zu
 * **Einheit:** Lebenserwartung (Jahre), Mortalitätsraten (%), Disability-Adjusted Life Years (DALY)
 * **Nachhaltigkeitsdimension:** Sozial
 * **Objekt:** Zielgröße
-### Bestandteil in folgenden Modellen
+
+**Bestandteil in folgenden Modellen**
+
 * Donut Model
 * SDGs 
 * Unip/SETAC SLCA
@@ -299,7 +337,9 @@ Bildung ist ein Schlüsselfaktor für individuelle Entwicklung und nachhaltigen 
 * **Einheit:** Alphabetisierungsrate (%), durchschnittliche Schulbesuchsjahre, Zugang zu Bildungseinrichtungen (%)
 * **Nachhaltigkeitsdimension:** Sozial
 * **Objekt:** Zielgröße
-### Bestandteil in folgenden Modellen
+
+**Bestandteil in folgenden Modellen**
+
 * Donut Model
 * SDGs 
 * Unip/SETAC SLCA
@@ -313,7 +353,9 @@ Ein fairer Lohn und sichere Arbeitsbedingungen sind entscheidend für die wirtsc
 * **Einheit:** Medianlohn, Armutsquote (%), Arbeitslosenquote (%)
 * **Nachhaltigkeitsdimension:** Sozial
 * **Objekt:** Zielgröße
-### Bestandteil in folgenden Modellen
+
+**Bestandteil in folgenden Modellen**
+
 * Donut Model
 * SDGs 
 * Unip/SETAC SLCA
@@ -327,7 +369,9 @@ Frieden bedeutet das Fehlen von Konflikten, Gewalt und Instabilität in einer Ge
 * **Einheit:** Anzahl Konflikte, Opfer von Gewalt (pro 100.000 Menschen), Flüchtlingszahlen
 * **Nachhaltigkeitsdimension:** Sozial
 * **Objekt:** Zielgröße
-### Bestandteil in folgenden Modellen
+
+**Bestandteil in folgenden Modellen**
+
 * Donut Model
 * SDGs 
 * Menschenrechte
@@ -340,7 +384,9 @@ Gleichheit und Gerechtigkeit sichern den gleichen Zugang zu Rechten, Ressourcen 
 * **Einheit:** Gini-Koeffizient (Ungleichheit), Anteil der Menschen mit Zugang zu Justiz (%)
 * **Nachhaltigkeitsdimension:** Sozial
 * **Objekt:** Zielgröße
-### Bestandteil in folgenden Modellen
+
+**Bestandteil in folgenden Modellen**
+
 * Donut Model
 * SDGs 
 * Unip/SETAC SLCA
@@ -354,7 +400,9 @@ Freiheit umfasst Meinungsfreiheit, künstlerische Ausdrucksmöglichkeiten und de
 * **Einheit:** Press Freedom Index, Zugang zu kulturellen Einrichtungen (%)
 * **Nachhaltigkeitsdimension:** Sozial
 * **Objekt:** Zielgröße
-### Bestandteil in folgenden Modellen
+
+**Bestandteil in folgenden Modellen**
+
 * Unip/SETAC SLCA
 * Menschenrechte
 * Zauberscheiben der Nachhaltigkeit
@@ -366,7 +414,9 @@ Politische Teilhabe bedeutet, dass alle Bürger das Recht haben, an politischen 
 * **Einheit:** Wahlbeteiligung (%), Freedom House Index
 * **Nachhaltigkeitsdimension:** Sozial
 * **Objekt:** Zielgröße
-### Bestandteil in folgenden Modellen
+
+**Bestandteil in folgenden Modellen**
+
 * Donut Model
 * SDGs 
 * PSILCA
@@ -380,7 +430,9 @@ Zugang zu sicheren, bezahlbaren und nachhaltigen Transportmöglichkeiten ist ent
 * **Einheit:** Anteil der Bevölkerung mit Zugang zu öffentlichen Verkehrsmitteln (%), Transportkostenanteil am Einkommen (%)
 * **Nachhaltigkeitsdimension:** Sozial
 * **Objekt:** Zielgröße
-### Bestandteil in folgenden Modellen
+
+**Bestandteil in folgenden Modellen**
+
 * SDGs 
 * Unip/SETAC SLCA
 * Zauberscheiben der Nachhaltigkeit
@@ -392,7 +444,9 @@ Soziale Gleichheit bedeutet die faire Verteilung von Ressourcen, Rechten und Cha
 * **Einheit:** Gini-Koeffizient, Armutsquote (%)
 * **Nachhaltigkeitsdimension:** Sozial
 * **Objekt:** Zielgröße
-### Bestandteil in folgenden Modellen
+
+**Bestandteil in folgenden Modellen**
+
 * Donut Model
 * SDGs 
 * Unip/SETAC SLCA
@@ -406,7 +460,9 @@ Geschlechtergleichheit gewährleistet gleiche Rechte, Chancen und Behandlungen u
 * **Einheit:** Gender Gap Index, Anteil weiblicher Führungskräfte (%), geschlechtsspezifische Lohnlücke (%)
 * **Nachhaltigkeitsdimension:** Sozial
 * **Objekt:** Zielgröße
-### Bestandteil in folgenden Modellen
+
+**Bestandteil in folgenden Modellen**
+
 * Donut Model
 * SDGs 
 * Menschenrechte
@@ -418,7 +474,9 @@ Zugang zu angemessenem Wohnraum und sanitären Einrichtungen ist essenziell für
 * **Einheit:** Anteil der Bevölkerung mit Zugang zu sauberem Wasser (%), Anteil der Menschen ohne angemessene Unterkunft (%)
 * **Nachhaltigkeitsdimension:** Sozial
 * **Objekt:** Zielgröße
-### Bestandteil in folgenden Modellen
+
+**Bestandteil in folgenden Modellen**
+
 * Donut Model
 * SDGs 
 * Unip/SETAC SLCA
@@ -433,7 +491,9 @@ Starke soziale Netzwerke und Gemeinschaften fördern Solidarität, gegenseitige 
 * **Einheit:** Soziale Vernetzungsraten (%), Anteil ehrenamtlicher Tätigkeiten (%)
 * **Nachhaltigkeitsdimension:** Sozial
 * **Objekt:** Zielgröße
-### Bestandteil in folgenden Modellen
+
+**Bestandteil in folgenden Modellen**
+
 * Donut Model
 * SDGs 
 * Unip/SETAC SLCA
@@ -448,7 +508,9 @@ Der Zugang zu zuverlässiger und erschwinglicher Energie ist entscheidend für w
 * **Einheit:** Anteil der Bevölkerung mit Stromzugang (%), Energieverbrauch pro Person (kWh)
 * **Nachhaltigkeitsdimension:** Sozial
 * **Objekt:** Zielgröße
-### Bestandteil in folgenden Modellen
+
+**Bestandteil in folgenden Modellen**
+
 * Donut Model
 * SDGs 
 * Unip/SETAC SLCA
@@ -462,7 +524,9 @@ Süßwasser ist eine lebenswichtige Ressource für Gesundheit, Landwirtschaft un
 * **Einheit:** Wasserverbrauch pro Kopf (m³/Jahr), Anteil der Bevölkerung mit Zugang zu sicherem Trinkwasser (%)
 * **Nachhaltigkeitsdimension:** Sozial
 * **Objekt:** Zielgröße
-### Bestandteil in folgenden Modellen
+
+**Bestandteil in folgenden Modellen**
+
 * Donut Model
 * SDGs 
 * Unip/SETAC SLCA
@@ -476,7 +540,9 @@ Der Zugang zu Rohstoffen wie Metallen, Baumaterialien oder landwirtschaftlichen 
 * **Einheit:** Verbrauch materieller Ressourcen pro Kopf (kg/Jahr), Recyclingquote (%)
 * **Nachhaltigkeitsdimension:** Sozial
 * **Objekt:** Zielgröße
-### Bestandteil in folgenden Modellen
+
+**Bestandteil in folgenden Modellen**
+
 * Unip/SETAC SLCA
 * PSILCA
 
@@ -487,7 +553,9 @@ Der Schutz persönlicher Daten und Privatsphäre ist ein grundlegendes Menschenr
 * **Einheit:** Anzahl Datenschutzverletzungen, Vertrauen in digitale Plattformen (%)
 * **Nachhaltigkeitsdimension:** Sozial
 * **Objekt:** Zielgröße
-### Bestandteil in folgenden Modellen
+
+**Bestandteil in folgenden Modellen**
+
 * Unip/SETAC SLCA
 * Menschenrechte
 
@@ -498,7 +566,9 @@ Migration kann durch wirtschaftliche Not, Konflikte oder Klimawandel erzwungen w
 * **Einheit:** Anzahl der Migranten/Flüchtlinge (pro Jahr), Anteil der Migranten an der Bevölkerung (%)
 * **Nachhaltigkeitsdimension:** Sozial
 * **Objekt:** Zielgröße
-### Bestandteil in folgenden Modellen
+
+**Bestandteil in folgenden Modellen**
+
 * Unip/SETAC SLCA
 * PSILCA
 * Zauberscheiben der Nachhaltigkeit
@@ -510,7 +580,9 @@ Kinderarbeit entsteht durch Armut, mangelnde Bildungschancen oder wirtschaftlich
 * **Einheit:** Anzahl arbeitender Kinder (Alter 5-17), Anteil an der Gesamtbevölkerung (%)
 * **Nachhaltigkeitsdimension:** Sozial
 * **Objekt:** Zielgröße
-### Bestandteil in folgenden Modellen
+
+**Bestandteil in folgenden Modellen**
+
 * Unip/SETAC SLCA
 * PSILCA
 
@@ -521,7 +593,9 @@ Zwangsarbeit betrifft Menschen, die gegen ihren Willen zur Arbeit gezwungen werd
 * **Einheit:** Anzahl Betroffener weltweit, Anteil an der Arbeitskraft (%)
 * **Nachhaltigkeitsdimension:** Sozial
 * **Objekt:** Zielgröße
-### Bestandteil in folgenden Modellen
+
+**Bestandteil in folgenden Modellen**
+
 * Unip/SETAC SLCA
 * PSILCA
 
@@ -532,7 +606,9 @@ Ein fairer Wettbewerb und Transparenz fördern Innovation und wirtschaftliches W
 * **Einheit:** Corruption Perception Index, Anzahl Wettbewerbsverstöße
 * **Nachhaltigkeitsdimension:** Sozial
 * **Objekt:** Zielgröße
-### Bestandteil in folgenden Modellen
+
+**Bestandteil in folgenden Modellen**
+
 * Unip/SETAC SLCA
 * PSILCA
 
@@ -543,7 +619,9 @@ Basismerkmale sind die grundlegenden Eigenschaften oder Funktionen eines Produkt
 * **Einheit:** Erfüllungsgrad, Fehlerquoten, Umsatzanteil
 * **Nachhaltigkeitsdimension:** Ökonomisch
 * **Objekt:** Zielgröße
-### Bestandteil in folgenden Modellen
+
+**Bestandteil in folgenden Modellen**
+
 * Kano
 * Magisches Dreieck
 
@@ -554,7 +632,9 @@ Leistungsmerkmale beschreiben die Funktionen oder Eigenschaften eines Produkts, 
 * **Einheit:** Erfüllungsgrad, Umsatzanteil, technische Leistungsindikatoren
 * **Nachhaltigkeitsdimension:** Ökonomisch
 * **Objekt:** Zielgröße
-### Bestandteil in folgenden Modellen
+
+**Bestandteil in folgenden Modellen**
+
 * Kano
 * Magisches Dreieck
 
@@ -565,7 +645,9 @@ Begeisterungsmerkmale sind Eigenschaftenoder Funktionen, die Kunden nicht erwart
 * **Einheit:** Net Promoter Score (NPS), Anteil positiver Kundenrückmeldungen (%)
 * **Nachhaltigkeitsdimension:** Ökonomisch
 * **Objekt:** Zielgröße
-### Bestandteil in folgenden Modellen
+
+**Bestandteil in folgenden Modellen**
+
 * Kano
 * Magisches Dreieck
 
@@ -576,7 +658,9 @@ Planungskosten umfassen die Ausgaben für die strategische und operative Vorbere
 * **Einheit:** Gesamtkosten der Planung (€), Planungszeit (Stunden/Tage)
 * **Nachhaltigkeitsdimension:** Ökonomisch
 * **Objekt:** Zielgröße
-### Bestandteil in folgenden Modellen
+
+**Bestandteil in folgenden Modellen**
+
 * Magisches Dreieck
 * Nach PLZ VDI2221
 
@@ -587,7 +671,9 @@ Entwicklungskosten decken alle Ausgaben für die Forschung sowie für die Entwic
 * **Einheit:** Forschungs- und Entwicklungsausgaben (€), Zeit bis zur Markteinführung (Tage/Monate/Jahre).
 * **Nachhaltigkeitsdimension:** Ökonomisch
 * **Objekt:** Zielgröße
-### Bestandteil in folgenden Modellen
+
+**Bestandteil in folgenden Modellen**
+
 * Magisches Dreieck
 * Nach PLZ VDI2221
 
@@ -598,7 +684,9 @@ Beschaffungskosten umfassen die Ausgaben für den Einkauf von Rohstoffen, Kompon
 * **Einheit:** Kosten pro Einheit (€/Stück), Gesamtkosten der Beschaffung (€)
 * **Nachhaltigkeitsdimension:** Ökonomisch
 * **Objekt:** Zielgröße
-### Bestandteil in folgenden Modellen
+
+**Bestandteil in folgenden Modellen**
+
 * Magisches Dreieck
 * Ehrlenspiel et al.: Kostengünstig Entwickeln und Konstruieren
 
@@ -609,7 +697,9 @@ Produktionskosten umfassen alle Ausgaben, die bei der Herstellung eines Produkts
 * **Einheit:** Gesammtkosten der Produktion (€), Kosten pro Stück (€), Energieverbrauch (kWh/Stück)
 * **Nachhaltigkeitsdimension:** Ökonomisch
 * **Objekt:** Zielgröße
-### Bestandteil in folgenden Modellen
+
+**Bestandteil in folgenden Modellen**
+
 * Magisches Dreieck
 * Ehrlenspiel et al.: Kostengünstig Entwickeln und Konstruieren
 * Nach PLZ VDI2221
@@ -621,7 +711,9 @@ Distributionskosten beinhalten die Ausgaben für Lagerung, Transport und Lieferu
 * **Einheit:** Gesammtkosten der Distibution (€), Transportkosten pro Einheit (€), Lagerkosten pro Quadratmeter (€)
 * **Nachhaltigkeitsdimension:** Ökonomisch
 * **Objekt:** Zielgröße
-### Bestandteil in folgenden Modellen
+
+**Bestandteil in folgenden Modellen**
+
 * Magisches Dreieck
 * Ehrlenspiel et al.: Kostengünstig Entwickeln und Konstruieren
 
@@ -632,7 +724,9 @@ Diese Kosten umfassen Ausgaben, die durch Reparaturen, Ersatzteile oder Rückers
 * **Einheit:** Gesammtkosten für Garantie- und Gewährleistung (€), Kosten pro Garantiefall (€), durchschnittliche Fehlerquote (%)
 * **Nachhaltigkeitsdimension:** Ökonomisch
 * **Objekt:** Zielgröße
-### Bestandteil in folgenden Modellen
+
+**Bestandteil in folgenden Modellen**
+
 * Magisches Dreieck
 * Nach PLZ VDI2221
 
@@ -643,7 +737,9 @@ Diese Kosten entstehen, wenn ein Produkt entsorgt, verwertet, recycelt oder zur�
 * **Einheit:** Gesammtkosten EoL-Kosten(€), Entsorgungskosten pro Einheit (€), Recyclingquote (%)
 * **Nachhaltigkeitsdimension:** Ökonomisch
 * **Objekt:** Zielgröße
-### Bestandteil in folgenden Modellen
+
+**Bestandteil in folgenden Modellen**
+
 * Magisches Dreieck
 * Nach PLZ VDI2221
 
@@ -654,7 +750,9 @@ Verwaltungskosten umfassen die allgemeinen Betriebsausgaben für Verwaltung, IT 
 * **Einheit:** Gesammtkosten für Verwaltung (€), Verwaltungskosten pro Mitarbeiter (€)
 * **Nachhaltigkeitsdimension:** Ökonomisch
 * **Objekt:** Zielgröße
-### Bestandteil in folgenden Modellen
+
+**Bestandteil in folgenden Modellen**
+
 * Magisches Dreieck
 * Ehrlenspiel et al.: Kostengünstig Entwickeln und Konstruieren
 
@@ -665,7 +763,9 @@ Kompensationskosten beziehen sich auf Ausgaben zur Behebung oder Kompensation vo
 * **Einheit:** Gesammtkosten für Kompensation (€), Zertifikatskosten (€)
 * **Nachhaltigkeitsdimension:** Ökonomisch
 * **Objekt:** Zielgröße
-### Bestandteil in folgenden Modellen
+
+**Bestandteil in folgenden Modellen**
+
 * Magisches Dreieck
 
 # Hintergrund
